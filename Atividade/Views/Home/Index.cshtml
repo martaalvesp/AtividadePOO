@@ -1,0 +1,25 @@
+﻿@model List<Atividade.Models.Projeto>
+
+<h2>Lista de Projetos</h2>
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>Nome</th>
+            <th>Sigla</th>
+            <th>Status</th>
+            <th>Ano</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var p in Model)
+        {
+            <tr>
+                <td>@p.Nome</td>
+                <td>@p.Sigla</td>
+                <td>@p.Status</td>
+                <td>@p.Ano</td>
+            </tr>
+        }
+    </tbody>
+</table>
